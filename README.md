@@ -52,22 +52,18 @@ A personal website presenting my skills, projects, education, and achievements.
 
 **Technologies:** HTML, CSS, JavaScript
 
-### ShopSense AI
+### SPACE-PHYSICS-LAB:
+A full-stack application built with a FastAPI backend and a Vite frontend, set up for deployment via Vercel.
 
-An e-commerce project exploring product discovery, shopping functionality, backend development, and AI-based personalization.
+### OrbitalGuard-AI:
+A project featuring FastAPI and Vite components,
 
-**Technologies:** HTML, CSS, JavaScript, Python, Flask, MySQL
+### 
+ Solar Wanderer
 
-### KrishiFleet
-
-A smart agriculture project focused on connecting farmers with suitable agricultural machinery.
-
-**Focus:** Equipment Discovery, Recommendations, Cost Estimation, Booking
-
-### Career Portal
-
-A career-oriented web application designed to help students explore career opportunities.
-
+• Tech Stack & Platforms:
+	• Frontend & Build Tool
+  
 **Technologies:** HTML, CSS, JavaScript
 
 ## Data Structures and Algorithms
