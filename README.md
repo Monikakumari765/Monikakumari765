@@ -95,7 +95,7 @@ Currently practicing problem-solving using C++.
 
 <br/>
 
-<img src="https://streak-stats.demolab.com?user=Monikakumari765&theme=tokyonight&hide_border=true" alt="GitHub Contribution Streak"/>
+<img src="https://streak-stats.demolab.com/?user=Monikakumari765&theme=tokyonight&hide_border=true&disable_animations=true" alt="GitHub Contribution Streak"/>
 
 </div>
 
